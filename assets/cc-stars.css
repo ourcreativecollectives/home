@@ -1,0 +1,159 @@
+/* Creative Collectives V16.3 — quiet night-sky texture and simplified studio cards.
+   The decoration sits BEHIND content, not on top of images/text/interactive controls. */
+
+/* Do away with the old gold stripe used as a decorative accent. */
+#why .why-card::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* One ambient starfield for all transparent charcoal sections of the site. */
+body { isolation: isolate; }
+.cc-starfield {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+  contain: paint;
+  transform: translate3d(0, var(--cc-star-scroll, 0px), 0);
+  transition: none;
+}
+body > main, body > footer, body > .subfooter {
+  position: relative;
+  z-index: 1;
+}
+/* The sticky header, modal dialogs and reading progress retain their own layering. */
+.cc-starfield::before,
+.cc-starfield::after {
+  content: "";
+  position: absolute;
+  inset: -4%;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  will-change: transform, opacity;
+}
+.cc-starfield::before {
+  background-image:
+    radial-gradient(circle 1.75px at 4% 13%, #fff9d8 94%, transparent),
+    radial-gradient(circle 1.45px at 12% 36%, #fff8d6 92%, transparent),
+    radial-gradient(circle 1.8px at 16% 72%, #eee9d2 93%, transparent),
+    radial-gradient(circle 1.45px at 23% 18%, #fffbe8 93%, transparent),
+    radial-gradient(circle 1.65px at 27% 54%, #fff3ce 93%, transparent),
+    radial-gradient(circle 1.35px at 32% 85%, #fffdf0 93%, transparent),
+    radial-gradient(circle 1.8px at 39% 28%, #f6ebc5 93%, transparent),
+    radial-gradient(circle 1.45px at 44% 63%, #fffdf3 93%, transparent),
+    radial-gradient(circle 1.65px at 48% 11%, #fff1b4 93%, transparent),
+    radial-gradient(circle 1.8px at 54% 78%, #f9f4d9 93%, transparent),
+    radial-gradient(circle 1.45px at 61% 38%, #fffdf1 93%, transparent),
+    radial-gradient(circle 1.8px at 67% 88%, #f4e8be 93%, transparent),
+    radial-gradient(circle 1.6px at 72% 17%, #fbf0ce 93%, transparent),
+    radial-gradient(circle 1.65px at 78% 57%, #f4ebd2 93%, transparent),
+    radial-gradient(circle 1.55px at 85% 26%, #fffefa 93%, transparent),
+    radial-gradient(circle 1.75px at 90% 75%, #fff2c5 93%, transparent),
+    radial-gradient(circle 1.6px at 97% 42%, #fff9df 93%, transparent),
+    radial-gradient(circle 1.45px at 5% 63%, #fff5ce 90%, transparent),
+    radial-gradient(circle 1.8px at 21% 94%, #f8df94 94%, transparent),
+    radial-gradient(circle 1.65px at 36% 6%, #f9f6e8 94%, transparent),
+    radial-gradient(circle 1.4px at 57% 16%, #fff8e5 94%, transparent),
+    radial-gradient(circle 1.8px at 76% 83%, #fce4a3 92%, transparent),
+    radial-gradient(circle 1.45px at 88% 52%, #f7f4e5 94%, transparent);
+  opacity: .84;
+  animation: cc-star-glide 48s ease-in-out infinite alternate;
+}
+.cc-starfield::after {
+  background-image:
+    radial-gradient(circle 1.35px at 8% 80%, #fff8db 95%, transparent),
+    radial-gradient(circle 1.45px at 18% 48%, #f5d787 93%, transparent),
+    radial-gradient(circle 1.2px at 26% 5%, #f5eed8 93%, transparent),
+    radial-gradient(circle 1.6px at 34% 31%, #fff6c8 93%, transparent),
+    radial-gradient(circle 1.4px at 41% 91%, #f9f1db 93%, transparent),
+    radial-gradient(circle 1.45px at 52% 48%, #ffd967 93%, transparent),
+    radial-gradient(circle 1.2px at 59% 5%, #f8f2dc 93%, transparent),
+    radial-gradient(circle 1.4px at 63% 69%, #fff8e2 93%, transparent),
+    radial-gradient(circle 1.6px at 73% 49%, #f5d786 93%, transparent),
+    radial-gradient(circle 1.35px at 81% 94%, #f8f0d6 93%, transparent),
+    radial-gradient(circle 1.6px at 92% 14%, #fff5c6 93%, transparent),
+    radial-gradient(circle 1.4px at 95% 58%, #f5ebd0 93%, transparent),
+    radial-gradient(circle 1.2px at 3% 39%, #fffbea 94%, transparent),
+    radial-gradient(circle 1.35px at 37% 73%, #fff8d8 94%, transparent),
+    radial-gradient(circle 1.55px at 68% 25%, #ffe1a2 94%, transparent),
+    radial-gradient(circle 1.4px at 84% 7%, #fff8d8 94%, transparent);
+  opacity: .52;
+  animation: cc-star-breathe 11s ease-in-out infinite alternate,
+             cc-star-glide-reverse 63s ease-in-out infinite alternate;
+}
+@keyframes cc-star-glide {
+  from { transform: translate3d(-0.4%, 0.3%, 0); }
+  to { transform: translate3d(1.2%, -1.1%, 0); }
+}
+@keyframes cc-star-glide-reverse {
+  from { transform: translate3d(1.1%, -.9%, 0); }
+  to { transform: translate3d(-1.2%, .9%, 0); }
+}
+@keyframes cc-star-breathe {
+  from { opacity: .40; }
+  to { opacity: .74; }
+}
+/* A handful of soft glints add depth without glowing over readable copy. */
+.cc-starfield {
+  background-image: radial-gradient(circle 5px at 18% 22%, rgba(255, 219, 122, .19) 0, transparent 100%),
+                    radial-gradient(circle 6px at 83% 69%, rgba(255, 252, 228, .16) 0, transparent 100%);
+  background-repeat: no-repeat;
+}
+/* The hero has an opaque charcoal surface, so it needs a separate star layer.
+   Keep the star points behind the real headline, buttons and portfolio artwork. */
+.v15-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle 1.8px at 5% 22%, rgba(255,255,247,.88) 94%, transparent),
+    radial-gradient(circle 1.55px at 14% 49%, rgba(255,229,160,.86) 94%, transparent),
+    radial-gradient(circle 2px at 21% 16%, rgba(250,247,229,.9) 94%, transparent),
+    radial-gradient(circle 1.65px at 27% 78%, rgba(255,250,231,.8) 94%, transparent),
+    radial-gradient(circle 1.4px at 34% 34%, rgba(255,238,197,.82) 94%, transparent),
+    radial-gradient(circle 1.75px at 42% 8%, rgba(255,254,247,.86) 94%, transparent),
+    radial-gradient(circle 1.45px at 49% 60%, rgba(255,229,160,.81) 94%, transparent),
+    radial-gradient(circle 1.7px at 58% 27%, rgba(249,248,240,.85) 94%, transparent),
+    radial-gradient(circle 1.55px at 63% 84%, rgba(255,239,194,.88) 94%, transparent),
+    radial-gradient(circle 2px at 73% 9%, rgba(255,255,239,.84) 94%, transparent),
+    radial-gradient(circle 1.45px at 80% 52%, rgba(255,233,160,.88) 94%, transparent),
+    radial-gradient(circle 1.9px at 89% 23%, rgba(255,254,243,.86) 94%, transparent),
+    radial-gradient(circle 1.7px at 96% 70%, rgba(255,241,194,.81) 94%, transparent),
+    radial-gradient(circle 1.55px at 10% 91%, rgba(255,251,234,.82) 94%, transparent),
+    radial-gradient(circle 1.45px at 38% 94%, rgba(255,234,168,.8) 94%, transparent),
+    radial-gradient(circle 1.7px at 92% 91%, rgba(255,255,239,.82) 94%, transparent);
+  background-repeat: no-repeat;
+  opacity: .94;
+  animation: cc-hero-stars 29s ease-in-out infinite alternate;
+}
+@keyframes cc-hero-stars { from {opacity: .65; transform:translateY(0)} to {opacity: 1; transform:translateY(-5px)} }
+/* Star points on the hero's existing texture (still below all text and imagery). */
+.hero-noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle 1.6px at 12% 31%, #fbf7dc 92%, transparent),
+    radial-gradient(circle 1.45px at 22% 70%, #fdf3c5 92%, transparent),
+    radial-gradient(circle 1.6px at 51% 19%, #f3f1e5 92%, transparent),
+    radial-gradient(circle 1.6px at 66% 61%, #fff6c9 92%, transparent),
+    radial-gradient(circle 1.6px at 84% 34%, #fffdf4 92%, transparent),
+    radial-gradient(circle 1.35px at 93% 82%, #f5e8b6 92%, transparent);
+  opacity: .82;
+  animation: cc-star-breathe 13s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cc-starfield::before, .cc-starfield::after, .hero-noise::after {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+  .cc-starfield { transform: none !important; }
+  .v15-hero::before { animation: none !important; transform: none !important; }
+}

@@ -1,0 +1,127 @@
+/* Creative Collectives V16.5 — consistent spacing and aligned grid systems.
+   Loaded LAST. Keeps V16.4's black/yellow palette, softness, stars, and motion. */
+:root {
+  --cc-page-gutter: clamp(20px, 3.4vw, 44px);
+  --cc-content-width: 1320px;
+  --cc-grid-gap: clamp(14px, 1.45vw, 20px);
+  --cc-section-gap: clamp(74px, 7.3vw, 112px);
+  --cc-card-padding: clamp(22px, 2.2vw, 32px);
+  --cc-card-radius: 24px;
+}
+/* Global widths and spacing, not a new layout theme. */
+.wrap {
+  width: min(var(--cc-content-width), calc(100% - 2 * var(--cc-page-gutter)));
+  margin-inline: auto;
+}
+.section-pad { padding-block: var(--cc-section-gap); }
+.section-intro { margin-bottom: clamp(28px, 3.25vw, 44px); }
+.title-pair { gap: clamp(24px, 3.4vw, 48px); }
+.title-pair > * { min-width: 0; }
+.title-pair > p { max-width: 340px; }
+/* Consistent gutters between independent components across the homepage. */
+.why-grid, .v15-studio-terms, .project-grid, .pricing-grid,
+.insight-grid, .v15-evidence-grid, .detail-proof-grid,
+.v6-service-worlds-grid { column-gap: var(--cc-grid-gap); row-gap: var(--cc-grid-gap); }
+/* Three studio principles: equal boxes; headings and copy aligned to a deliberate baseline. */
+#why .why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--cc-grid-gap);
+  margin-top: 30px;
+}
+#why .why-grid > .why-card {
+  grid-column: auto !important; /* override the older last-card full-span rule */
+  min-width: 0;
+  min-height: 272px;
+  padding: var(--cc-card-padding);
+  display: grid;
+  grid-template-rows: 22px 122px 1fr;
+  align-items: start;
+  border-radius: var(--cc-card-radius);
+}
+#why .why-card .why-index { align-self: start; line-height: 1.35; }
+#why .why-card h3 {
+  align-self: start;
+  margin: 25px 0 0;
+  padding: 0;
+  font-size: clamp(24px, 2.25vw, 31px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+#why .why-card p {
+  align-self: start;
+  min-width: 0;
+  margin: 0;
+  font-size: clamp(14px, 1.1vw, 15px);
+  line-height: 1.65;
+}
+/* The three project commitments are equal and never leave an orphan row. */
+#why .v15-studio-terms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: var(--cc-grid-gap);
+  margin-top: var(--cc-grid-gap);
+  align-items: stretch;
+}
+#why .v15-studio-terms > div {
+  min-width: 0;
+  min-height: 128px;
+  padding: clamp(20px, 1.75vw, 26px);
+  border-radius: 18px;
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: start;
+  gap: 13px;
+}
+#why .v15-studio-terms b { align-self: start; line-height: 1.35; }
+#why .v15-studio-terms span { align-self: start; line-height: 1.55; }
+#why .why-bottom { margin-top: clamp(22px, 2.8vw, 36px); }
+/* Related three-item content sections (case-study evidence, deliverables, articles). */
+.v15-evidence-grid, .article-list { gap: var(--cc-grid-gap); }
+.deliver-grid:has(> :nth-child(3):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.deliver-grid > *, .v15-evidence-grid > *,
+.article-list > *, .detail-proof-grid > *,
+.project-grid > *, .pricing-grid > *, .v6-service-worlds-grid > * {
+  min-width: 0;
+}
+/* Keep content columns, forms and button rows from bleeding outside their shells. */
+.service-playground > *, .contact-grid > *, .body-split > *,
+.detail-hero > *, .demo-bottom > * { min-width: 0; }
+.why-card, .price-card, .project-card, .article-card,
+.proof-item, .v15-studio-terms > div { overflow-wrap: break-word; }
+
+@media (max-width: 1000px) {
+  /* Single column is intentional: avoid the 2 + 1 orphan layout. */
+  #why .why-grid,
+  #why .v15-studio-terms,
+  .v15-evidence-grid,
+  .article-list,
+  .deliver-grid:has(> :nth-child(3):last-child) {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+  #why .why-grid > .why-card { min-height: 0; grid-template-rows: auto auto auto; }
+  #why .why-card h3 { margin: 22px 0 12px; }
+  #why .v15-studio-terms > div { min-height: 106px; }
+  .article-list { padding-inline: var(--cc-page-gutter); }
+}
+@media (max-width: 650px) {
+  :root {
+    --cc-page-gutter: 18px;
+    --cc-grid-gap: 12px;
+    --cc-section-gap: 69px;
+    --cc-card-padding: 22px;
+    --cc-card-radius: 21px;
+  }
+  .section-intro { margin-bottom: 27px; }
+  .title-pair { gap: 17px; }
+  .title-pair > p { max-width: none; }
+  #why .why-grid { margin-top: 22px; }
+  #why .why-grid > .why-card { min-height: 0; }
+  #why .why-card h3 { font-size: clamp(24px, 6.8vw, 29px); margin: 18px 0 12px; }
+  #why .v15-studio-terms > div { padding: 20px 22px; min-height: 103px; }
+  #why .why-bottom { margin-top: 24px; }
+  .deliver-grid:has(> :nth-child(3):last-child) { gap: 10px; }
+}

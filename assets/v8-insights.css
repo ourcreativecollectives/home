@@ -1,0 +1,28 @@
+/* Creative Collectives V8 — editorial studio notes image cards */
+#insights .insight-grid{gap:clamp(15px,1.7vw,25px);align-items:stretch}
+#insights .insight-card{display:flex;flex-direction:column;padding:0;overflow:hidden;border:1px solid #3b3a35;border-radius:15px;background:linear-gradient(155deg,#252521,#1b1b1a 70%);color:#f5f1e8;min-width:0;box-shadow:0 14px 42px #00000024;transition:border-color .24s,transform .28s,box-shadow .28s}
+#insights .insight-card:hover,#insights .insight-card:focus-visible{border-color:#ffce08;transform:translateY(-5px);box-shadow:0 22px 46px #00000039,0 0 28px #ffce0812}
+#insights .insight-card:focus-visible{outline:2px solid #ffce08;outline-offset:4px}
+#insights .insight-visual{display:block;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.86;background:#20201b;border-bottom:1px solid #ffffff20}
+#insights .insight-visual::after{content:'';position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(180deg,#08080756,transparent 37%,#0a0a0980 100%)}
+#insights .insight-visual img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .65s cubic-bezier(.2,.65,.3,1),filter .35s;filter:saturate(.95)}
+#insights .insight-card:hover .insight-visual img,#insights .insight-card:focus-visible .insight-visual img{transform:scale(1.055);filter:saturate(1.1)}
+#insights .insight-issue{position:absolute;z-index:2;top:15px;left:16px;font-size:10px;line-height:1;color:#171710;background:#ffce08;padding:10px 11px;border-radius:4px;font-weight:900;letter-spacing:.13em;box-shadow:0 6px 20px #0004}
+#insights .insight-visual-corner{position:absolute;z-index:2;right:15px;bottom:14px;display:grid;place-items:center;border:1px solid #ffffff90;background:#0008;color:#fff;width:34px;height:34px;border-radius:50%;font-size:19px;transition:background .25s,transform .25s}
+#insights .insight-card:hover .insight-visual-corner{background:#ffce08;color:#151515;transform:rotate(45deg)}
+#insights .insight-copy{display:flex;flex-direction:column;flex:1;padding:23px 23px 24px}
+#insights .insight-copy>small{display:block;letter-spacing:.145em;font-size:10px;font-weight:800;color:#d7c37c;margin:0 0 13px}
+#insights .insight-copy h3{font-family:var(--heading);letter-spacing:-.05em;font-size:clamp(23px,2.1vw,31px);line-height:1.12;color:#f4f1e9;margin:0 0 14px;flex:none}
+#insights .insight-description{font-size:13px;line-height:1.65;color:#bcb9b1;max-width:40ch;display:block;margin-bottom:27px}
+#insights .insight-arrow{border-top:1px solid #ffffff29;margin:auto 0 0;padding:17px 0 0;color:#ffdd51;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;font-size:12px}
+#insights .insight-read-icon{display:grid;place-items:center;border:1px solid #ffffff37;width:30px;height:30px;border-radius:50%;font-size:18px;color:#fff;transition:background .2s,color .2s}
+#insights .insight-card:hover .insight-read-icon{background:#ffce08;color:#111}
+@media(max-width:860px){#insights .insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#insights .insight-copy{padding:20px}#insights .insight-copy h3{font-size:clamp(22px,3vw,29px)}}
+@media(max-width:640px){#insights .insight-grid{grid-template-columns:1fr;gap:18px}#insights .insight-copy{padding:21px 22px 23px}#insights .insight-visual{aspect-ratio:1.86}#insights .insight-copy h3{font-size:26px}#insights .insight-description{font-size:13px}#insights .insight-issue{top:13px;left:13px}}
+@media(prefers-reduced-motion:reduce){#insights .insight-card,#insights .insight-visual img,#insights .insight-visual-corner{transition:none!important}}
+/* The separate /insights/ page uses the same editorial photography. */
+.article-card-thumb{display:block;aspect-ratio:1.86;overflow:hidden;margin:-21px -21px 20px;border-radius:8px 8px 0 0;background:#171713}
+.article-card-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.article-card:hover .article-card-thumb img{transform:scale(1.04)}
+.article-hero-visual{width:100%;max-height:430px;aspect-ratio:1.86;object-fit:cover;border-radius:12px;margin:18px 0 24px;box-shadow:0 16px 45px #0003}
+@media(prefers-reduced-motion:reduce){.article-card-thumb img{transition:none}}
