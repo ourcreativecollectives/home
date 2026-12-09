@@ -1,0 +1,3 @@
+Creative Collectives V16.5 preview for GitHub Pages /home/.
+Legal terms and inquiry backend are not production approved. All public pages include noindex.
+Publish final version only after approved legal terms, enabled secure forms, and tested email delivery.
