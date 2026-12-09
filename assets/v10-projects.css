@@ -1,0 +1,38 @@
+
+/* V10 — actual brand reference portfolio imagery */
+#work .work-card .work-photo {object-position:center;filter:saturate(.98);}
+#work .work-card:hover .work-photo {transform:scale(1.032);filter:saturate(1.02);}
+#work .work-card .work-visual::before {display:none!important;}
+#work .work-card .work-visual {background:#1b1b1b;}
+#work .work-card .corner-tag {background:#f6f4ede8;color:#161616;box-shadow:none;backdrop-filter:blur(5px);}
+#work .work-card .work-visual-caption {font-size:clamp(13px,1.15vw,16px);}
+#work .world-justsigned .work-photo{object-position:center;}
+#work .world-dulce .work-photo,#work .world-ezam .work-photo {object-position:center;}
+.v6-case-gallery img {object-fit:cover;}
+.project-website-link{display:inline-flex;margin-top:12px;padding:11px 15px;border:1px solid currentColor;border-radius:4px;color:inherit;font-weight:700;text-decoration:none;}
+.project-website-link:hover{background:#ffcf00;color:#161616;border-color:#ffcf00;}
+@media (max-width:660px){#work .work-card .work-visual{height:290px;}#work .work-card .corner-tag{font-size:9px;}}
+
+.v6-case-gallery img[src*="original-reference"]{object-fit:contain;background:#e9e3d8;}
+
+/* V11 — keep the official wide EZAM poster intact in the case-study hero. */
+.v6-case-ezam .detail-photo {
+  min-height:0;
+  aspect-ratio:16 / 9;
+  align-self:center;
+  background:#102838;
+}
+.v6-case-ezam .detail-photo img {
+  position:relative;
+  display:block;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  object-fit:contain;
+}
+/* Poster contains its own brand message; do not cover it with generated card labels. */
+#work .world-ezam .work-visual-caption,
+#work .world-ezam .work-visual-number,
+#work .world-ezam .v6-work-big-index {display:none!important;}
+#work .world-ezam.work-visual::after {display:none;}

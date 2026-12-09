@@ -1,0 +1,221 @@
+/* Creative Collectives V7 — precision polish: intentional depth, legibility and a unified rhythm. */
+:root{--cc7-gold:#ffce08;--cc7-soft:#f2efe7;--cc7-night:#1b1c19;--cc7-line:rgba(255,255,255,.13)}
+html{scroll-padding-top:88px}
+button,a{transition-duration:.22s}
+/* One legible positioning ribbon; never two overlapping marquees. */
+.marquee{display:none!important}
+.v6-intro-band{height:auto;min-height:72px;box-shadow:inset 0 1px 0 #fff7,inset 0 -1px 0 #14141418;border:0;overflow:hidden}
+.v6-band-inner{width:100%;min-width:0;max-width:1440px;margin:auto;padding:0 46px;display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr);align-items:center;gap:24px;white-space:normal;animation:none;font:850 11px/1.3 var(--body);letter-spacing:.12em;text-align:center}
+.v6-band-inner>span:nth-child(6),.v6-band-inner>span:nth-child(7){display:none}
+.v6-band-inner>span:nth-child(2),.v6-band-inner>span:nth-child(4){font-size:21px;opacity:.65}
+.v6-band-inner>span:not(.v6-band-asterisk){max-width:100%;text-wrap:balance}
+/* Studio: legible gold and a stamp that belongs to its card. */
+.agency-story{isolation:isolate}
+.agency-story .story-grid{gap:clamp(36px,6vw,110px);grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr)}
+.agency-story .section-heading{font-size:clamp(48px,5.45vw,83px);line-height:1.025;letter-spacing:-.069em;max-width:790px;margin:23px 0}
+.agency-story .section-heading em{color:#d9ac04;text-shadow:none}
+:root[data-theme="dark"] .agency-story .section-heading em{color:#ffcf21}
+.agency-story .js-reveal > p{font-size:15px;max-width:570px;line-height:1.8}
+.agency-story .story-panel{transform:none;border:1px solid #605433;box-shadow:9px 11px 0 #eac00b,0 24px 62px #0004;border-radius:12px;padding:clamp(28px,3vw,43px) clamp(26px,3vw,43px) 75px}
+.agency-story .story-panel::before{border-radius:12px;background:radial-gradient(circle at 95% 4%,#ffdc412b,transparent 47%),repeating-linear-gradient(132deg,transparent 0,transparent 27px,#ffffff05 28px,#ffffff05 29px)}
+.agency-story .story-panel h3{font-size:clamp(30px,3.2vw,44px);line-height:1.11;letter-spacing:-.055em;max-width:370px;margin:27px 0 22px}
+.agency-story .story-panel p{font-size:13px;line-height:1.75;max-width:420px;margin:11px 0}
+.agency-story .story-panel small{max-width:calc(100% - 125px);font-size:10px;line-height:1.65;color:#cbc4b0;margin:26px 0 0;padding:18px 0 0}
+.v6-studio-stamp{right:25px!important;bottom:18px!important;z-index:2!important;transform:rotate(-11deg);width:112px;height:112px;border:4px solid #292820;box-shadow:0 8px 18px #0008,0 0 0 5px #ffce081e}
+.v6-studio-stamp span{font-size:7px;letter-spacing:.08em}
+.v6-studio-stamp strong{font-size:16px!important;line-height:.95;margin:3px 0;letter-spacing:-.065em}
+.v6-studio-stamp i{font-size:17px}
+.story-ctas{gap:12px}
+/* Typography: prevent nearly touching letters and cramped multi-line headlines. */
+.section-heading{letter-spacing:-.059em!important;line-height:1.045}
+#services .section-heading{max-width:850px;line-height:1.035;font-size:clamp(42px,5.5vw,79px);text-wrap:balance}
+#services .section-top{gap:28px;margin-bottom:34px}
+#services .section-top>p{max-width:310px;line-height:1.8}
+/* Studio menu: consistent dimensions and high-clarity selected state. */
+.v6-services-experience{border:1px solid #9e9a8d;min-height:645px;box-shadow:0 16px 42px #1d1a121d;border-radius:12px;overflow:hidden}
+.v6-service-menu{background:#f7f4ec}
+.v6-service-menu::before{padding:16px 24px 25px;color:#5d594f}
+.v6-service-tab{min-height:76px;padding:18px 24px;grid-template-columns:35px 1fr 20px;letter-spacing:-.035em;font-size:clamp(16px,1.38vw,20px);line-height:1.2}
+.v6-service-tab.is-active,.v6-service-tab:hover{padding-left:28px}
+.v6-service-tab:focus-visible{outline:3px solid #111;outline-offset:-4px;z-index:1}
+.v6-service-detail{grid-template-rows:minmax(345px,1fr) auto}
+.v6-detail-art{background:radial-gradient(circle at 60% 35%,#4f4a35,#171916 68%)}
+.v6-art-center{inset:69px 34px 64px}
+.v6-service-copy{padding:29px 34px 31px;gap:11px 28px;align-items:center}
+.v6-service-copy h3{font-size:clamp(30px,3.15vw,45px);letter-spacing:-.062em;line-height:1.08;max-width:470px;text-wrap:balance}
+.v6-service-copy p{font-size:13px;line-height:1.7;color:#dfdbd0;max-width:510px;margin:0}
+.v6-service-copy .v6-superlabel{font-size:10px;color:#ffd746;letter-spacing:.13em}
+.v6-detail-chips{margin-top:6px}
+.v6-detail-chips span{font-size:10px;color:#e4e0d5;border-color:#827e70;padding:7px 12px}
+.v6-service-link{border-radius:6px;min-width:195px;padding:16px 20px;box-shadow:0 8px 26px #f5c10019}
+.v6-studio-footnote{color:#7e796e;line-height:1.55}
+/* Brand identity preview: real compositional hierarchy rather than oversize clashing glyphs. */
+.v7-brand-board{width:min(82%,520px);min-height:226px;position:relative;padding:26px 28px;background:#f4f0e6;border:1px solid #fff8;color:#161715;transform:rotate(-5deg);box-shadow:17px 18px 0 #e8bb00,0 30px 60px #0009;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.v7-brand-mark{font:800 clamp(85px,11vw,160px)/.7 var(--heading);letter-spacing:-.14em;color:#151713}
+.v7-brand-mark span{font:800 12px var(--body);vertical-align:top;letter-spacing:0;margin-left:8px;color:#806500}
+.v7-brand-meta{display:flex;flex-direction:column;gap:16px;min-width:0}
+.v7-brand-meta small{font:800 9px var(--body);letter-spacing:.12em;color:#7d775c}
+.v7-brand-meta b{font:800 clamp(16px,2vw,27px)/1.05 var(--heading);letter-spacing:-.07em}
+.v7-brand-swatches{display:flex;gap:6px;grid-column:1/-1}
+.v7-brand-swatches i{height:20px;flex:1;background:#1b1c1a}
+.v7-brand-swatches i:nth-child(2){background:#ffce08}.v7-brand-swatches i:nth-child(3){background:#e9e3d6}.v7-brand-swatches i:nth-child(4){background:#77705a}
+/* Marketing: a truthful campaign design system, not a fake performance graph. */
+.v7-campaign{display:grid;grid-template-columns:1fr 1fr;gap:11px;width:min(87%,540px);transform:rotate(-4deg)}
+.v7-campaign-card{background:#1b1c1a;border:1px solid #bbaa6655;color:#faf3df;box-shadow:0 20px 45px #0008;min-height:116px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between}
+.v7-campaign-card:nth-child(1){grid-column:span 2;min-height:110px;background:linear-gradient(105deg,#232623,#373122)}
+.v7-campaign-card:nth-child(2){background:#ffce08;color:#181914}
+.v7-campaign-card:nth-child(3){background:#eee7d9;color:#1b1c1a}
+.v7-campaign-card small{font:800 9px var(--body);letter-spacing:.15em;opacity:.8}
+.v7-campaign-card strong{font:800 clamp(18px,2.2vw,28px)/1.08 var(--heading);letter-spacing:-.052em}
+.v7-campaign-card .v7-route{font:900 35px/1 var(--heading);letter-spacing:-.06em;color:#ffd32d;white-space:nowrap}
+.v7-campaign-card:nth-child(2) strong,.v7-campaign-card:nth-child(3) strong{font-size:clamp(17px,1.7vw,23px)}
+/* Direction: remove novelty 3D word jumble; keep experimental editorial style. */
+.v7-direction{width:min(84%,560px);min-height:240px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;transform:rotate(-5deg);padding:30px 34px;background:linear-gradient(135deg,#f3eee3,#d7caa0);color:#1a1b18;box-shadow:20px 18px 0 #edc100,0 38px 75px #0008}
+.v7-direction small{font:850 10px var(--body);letter-spacing:.19em;color:#756638}
+.v7-direction b{font:900 clamp(48px,6vw,90px)/.86 var(--heading);letter-spacing:-.095em}
+.v7-direction em{color:#b78c00;font-style:normal}
+.v7-direction span{font:700 11px var(--body);letter-spacing:.05em}
+/* Main positioning statement: the second oversized seal caused overlap. */
+.v6-statement-seal{display:none!important}
+.v6-statement{min-height:355px;display:flex;align-items:center;background:linear-gradient(105deg,#ffce08,#ffdb3e)}
+.v6-statement .statement-wrap{width:100%;min-height:355px;gap:50px;grid-template-columns:minmax(0,1fr) auto}
+.v6-statement .statement-wrap>div:first-child{max-width:850px}
+.v6-statement h2{font-size:clamp(48px,6.3vw,90px);letter-spacing:-.068em;line-height:1.025}
+.v6-statement p{max-width:470px;margin-top:20px;font-size:14px;line-height:1.7}
+.v6-statement .seal{width:160px;height:160px;transform:rotate(-12deg);border-width:2px;font-size:13px;letter-spacing:.085em;line-height:1.65;background:#ffd946;box-shadow:0 15px 40px #6b52003b}
+/* Pricing: deep contrast, refined edges, readable conversions and an elegant scope panel. */
+#pricing{background:linear-gradient(155deg,#22231f 0%,#181a18 70%,#242219 100%);color:#f4f0e4}
+#pricing .section-top>p{color:#d1ccbf}
+#pricing .pricing-grid{gap:22px;align-items:stretch;margin-top:17px}
+#pricing .price-card,#pricing .price-card:not(.featured){min-width:0;padding:30px 29px;border-radius:12px;background:linear-gradient(165deg,#31312a,#252620 76%);border:1px solid #575346;color:#f7f3e8;box-shadow:0 16px 38px #0004;overflow:hidden}
+#pricing .price-card::before{content:'';position:absolute;pointer-events:none;width:210px;height:210px;right:-75px;top:-92px;background:radial-gradient(circle,#fcd83d20,transparent 69%);opacity:.85}
+#pricing .price-card.featured{background:linear-gradient(155deg,#282720,#111310 83%);border:1px solid #e3b800;box-shadow:0 0 0 1px #b08a0a inset,0 20px 55px #0008}
+#pricing .price-card.featured::after{height:5px;background:#ffce08}
+#pricing .price-card:hover,#pricing .price-card:not(.featured):hover{transform:translateY(-4px);box-shadow:0 23px 50px #0007;border-color:#dfb600}
+#pricing .price-card.featured:hover{box-shadow:0 25px 60px #000a,0 0 0 1px #e4b900 inset}
+#pricing .price-tag{color:#d8cfb8}
+#pricing .price-card.featured .price-tag{color:#ffe064}
+#pricing .price-card h3{font-size:clamp(27px,2.6vw,35px);line-height:1.15;letter-spacing:-.052em;color:#fff;margin:17px 0 8px}
+#pricing .price-value strong{font-size:clamp(43px,4vw,60px);color:#fff;line-height:1.04;letter-spacing:-.065em}
+#pricing .price-value small,#pricing .price-card.featured .price-value small{color:#d0caba;font-size:11px}
+#pricing .price-description,#pricing .price-card.featured .price-description{color:#e0dcd2;min-height:70px;line-height:1.7;margin:20px 0 22px}
+#pricing .price-features,#pricing .price-card.featured .price-features{color:#e8e3d7}
+#pricing .price-features li,#pricing .price-card.featured .price-features li{border-color:#ffffff27;line-height:1.55}
+#pricing .price-alternate,#pricing .price-card.featured .price-alternate{display:inline-flex;flex-wrap:wrap;align-self:flex-start;align-items:center;gap:5px;border:1px solid #7a7154;padding:9px 11px;border-radius:8px;color:#eae3d1;background:#ffffff0a;font-weight:650;font-size:11px;margin:13px 0 0}
+#pricing .price-alternate span,#pricing .price-card.featured .price-alternate span{color:#ffd953;font-weight:850}
+#pricing .price-card .button{box-shadow:none;border-radius:7px;min-height:54px;color:#191a16;background:#f2efe4}
+#pricing .price-card .button:hover{background:#fff;box-shadow:0 6px 20px #0003}
+#pricing .price-card.featured .button{background:#ffce08;color:#111}
+#pricing .price-card.featured .button:hover{background:#ffe06a}
+#pricing .price-note{font-size:11px;line-height:1.8;color:#d7d0bf;margin-top:23px}
+#pricing #ccFxStatus{color:#ffde6e;font-weight:850}
+#pricing .pricing-big-tag{background:#ffce08;color:#1a1a15;border-radius:50px;line-height:1.35}
+#pricing .pricing-context{background:#ffffff0b;color:#eee9dc;border-color:#74664b}
+#pricing .pricing-context strong{color:#ffe47a}
+#pricing .scope-note{display:grid;grid-template-columns:minmax(210px,.82fr) minmax(0,1.45fr) auto;align-items:center;gap:32px;border:1px solid #d8ccb1;background:#eee9dc;color:#171917;border-radius:12px;margin-top:30px;box-shadow:0 13px 32px #0004;padding:32px}
+#pricing .scope-note .eyebrow{color:#806509}
+#pricing .scope-note h3{font-size:clamp(21px,2.25vw,29px);line-height:1.2;color:#1c1d19;letter-spacing:-.04em}
+#pricing .scope-note p{color:#45433b;font-size:12px;line-height:1.8}
+#pricing .scope-note .text-cta{color:#111b16;font-size:12px;white-space:normal;min-width:165px}
+/* Studio notes: remove hard double shadows, unify image and typography scale. */
+#insights{background:var(--paper)}
+#insights .insight-grid{gap:23px}
+#insights .insight-card{border-radius:12px;overflow:hidden;padding:12px 12px 25px;background:var(--card);border:1px solid var(--line);box-shadow:0 7px 22px #0000001b;transition:transform .28s,box-shadow .28s,border-color .28s}
+#insights .insight-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px #00000025;border-color:#c9a518}
+#insights .insight-illustration{height:205px;border-radius:7px;background:radial-gradient(circle at 80% 26%,#63551866,transparent 45%),linear-gradient(135deg,#292b24,#181a17);isolation:isolate}
+#insights .insight-illustration-b{background:radial-gradient(circle at 80% 26%,#58634a66,transparent 45%),linear-gradient(135deg,#20271e,#191a18)}
+#insights .insight-illustration-c{background:radial-gradient(circle at 80% 25%,#93751b44,transparent 45%),linear-gradient(135deg,#26251e,#151716)}
+#insights .insight-illustration::before{inset:18px;border:1px solid #ffce0844;transform:rotate(-25deg) scale(1.08)}
+#insights .insight-illustration b{font-size:clamp(69px,7vw,110px);line-height:1;letter-spacing:-.085em;text-shadow:0 9px 35px #ffce0844}
+#insights .insight-illustration-b b{font-size:67px}
+#insights .insight-card>small{color:var(--muted);margin:23px 12px 0;font-size:10px}
+#insights .insight-card h3{font-size:clamp(23px,2.2vw,30px);line-height:1.17;letter-spacing:-.05em;margin:13px 12px 31px}
+#insights .insight-arrow{margin:0 12px;padding-top:18px;border-top:1px solid var(--line);font-size:12px}
+/* Responsive: avoid clipped stamps, cards and oversized headings. */
+@media(max-width:1100px){
+ .agency-story .story-grid{grid-template-columns:1fr 1fr;gap:40px}
+ #pricing .scope-note{grid-template-columns:1fr 1.4fr}
+ #pricing .scope-note .text-cta{grid-column:2}
+ .v6-band-inner{padding:0 26px;gap:15px;font-size:10px}
+}
+@media(max-width:900px){
+ .agency-story .story-grid{grid-template-columns:1fr;gap:32px}
+ .agency-story .story-panel{max-width:720px;width:100%}
+ .v6-service-menu{padding:0;scrollbar-width:thin}
+ .v6-service-tab{min-height:61px;min-width:170px;padding:15px;line-height:1.3}
+ .v6-service-tab.is-active,.v6-service-tab:hover{padding-left:15px}
+ #pricing .pricing-grid{gap:15px}
+ #pricing .scope-note{grid-template-columns:1fr;gap:12px}
+ #pricing .scope-note .text-cta{grid-column:1;justify-self:start;margin-top:4px}
+ .v6-statement .seal{width:125px;height:125px;font-size:11px}
+}
+@media(max-width:650px){
+ .v6-intro-band{min-height:54px}
+ .v6-band-inner{padding:0 14px;grid-template-columns:20px minmax(0,1fr) 20px;gap:12px}
+ .v6-band-inner>span:nth-child(1),.v6-band-inner>span:nth-child(3),.v6-band-inner>span:nth-child(6),.v6-band-inner>span:nth-child(7){display:none}
+ .v6-band-inner>span:nth-child(2){grid-column:1;grid-row:1;display:block}
+ .v6-band-inner>span:nth-child(5){grid-column:2;grid-row:1;font-size:10px}
+ .v6-band-inner>span:nth-child(4){grid-column:3;grid-row:1;display:block}
+ .agency-story .section-heading{font-size:clamp(43px,10.5vw,66px);letter-spacing:-.06em;line-height:1.04}
+ .agency-story .story-panel{padding:27px 24px 110px;margin-right:0}
+ .agency-story .story-panel small{max-width:none;padding-right:5px;margin-bottom:0}
+ .v6-studio-stamp{width:97px;height:97px;right:18px!important;bottom:10px!important}
+ .v6-studio-stamp span{font-size:6px}.v6-studio-stamp strong{font-size:14px!important}
+ #services .section-heading{font-size:clamp(39px,9.8vw,60px)}
+ .v6-services-experience{min-height:0}
+ .v6-service-detail{grid-template-rows:280px auto}
+ .v6-detail-art{min-height:280px}
+ .v6-art-center{inset:63px 16px 52px}
+ .v6-service-copy{padding:25px 21px;grid-template-columns:1fr;gap:14px}
+ .v6-service-copy h3{font-size:clamp(30px,8vw,40px)}
+ .v6-service-copy p,.v6-detail-chips,.v6-service-link{grid-column:1;grid-row:auto}
+ .v6-service-link{min-width:0;width:100%;margin-top:5px}
+ .v7-brand-board{width:90%;min-height:154px;padding:18px;gap:8px 12px}
+ .v7-brand-mark{font-size:76px}
+ .v7-brand-meta b{font-size:15px}
+ .v7-brand-meta small{font-size:7px}
+ .v7-brand-swatches i{height:13px}
+ .v7-campaign{width:93%;gap:6px}
+ .v7-campaign-card{min-height:85px;padding:12px 13px}
+ .v7-campaign-card:nth-child(1){min-height:80px}
+ .v7-campaign-card small{font-size:7px}
+ .v7-campaign-card strong{font-size:17px}
+ .v7-campaign-card .v7-route{font-size:21px}
+ .v7-direction{padding:20px 22px;width:92%;min-height:184px}
+ .v7-direction b{font-size:48px}
+ .v6-statement .statement-wrap{min-height:310px;grid-template-columns:1fr;gap:15px;padding-top:55px;padding-bottom:55px}
+ .v6-statement .seal{width:104px;height:104px;justify-self:end;line-height:1.5}
+ .v6-statement h2{font-size:clamp(47px,11vw,70px)}
+ #pricing .pricing-grid{gap:16px}
+ #pricing .price-card{padding:27px 23px}
+ #pricing .price-description{min-height:0}
+ #pricing .scope-note{padding:25px;gap:11px}
+ #insights .insight-card{padding:12px 12px 23px}
+ #insights .insight-illustration{height:188px}
+}
+@media(prefers-reduced-motion:reduce){.v6-band-inner,#insights .insight-card,#pricing .price-card{animation:none;transition:none}}
+/* Final legibility and art spacing refinements */
+.v7-brand-board{width:min(76%,500px);min-height:200px;padding:20px 26px}
+.v7-brand-mark{font-size:clamp(80px,10vw,140px)}
+.v6-art-bottom{bottom:18px}
+#pricing .pricing-tab{background:#2a2b25;color:#eee6d6;border-color:#827861}
+#pricing .pricing-tab:hover,#pricing .pricing-tab.active{background:#ffce08;color:#151710;border-color:#ffce08}
+#pricing .currency-control-label{color:#eee3ca}
+#pricing .pricing-context-right{color:#dbceac}
+@media(max-width:650px){.v7-brand-board{width:88%;min-height:156px;padding:16px 19px}.v7-brand-mark{font-size:73px}}
+/* Motion is immediate enough to keep pace with scrolling. */
+.js-reveal{transition:opacity .34s ease-out,transform .34s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:650px){
+  /* A compact floating conversion action replaces the intrusive full-width overlay. */
+  .v6-mobile-project-cta{left:auto;right:14px;bottom:14px;width:auto;max-width:190px;min-height:43px;gap:15px;padding:11px 15px;border-radius:100px;font-size:9px;letter-spacing:.065em;box-shadow:0 8px 28px #0007;border:1px solid #fbe074}
+  .v6-mobile-project-cta b{font-size:15px}
+  .v6-brand-art .v6-art-center{inset:65px 20px 60px}
+}
+@media(max-width:650px){
+ /* The navigation and section CTAs already provide conversion routes. Do not obscure work. */
+ .v6-mobile-project-cta{display:none!important}
+ .v6-brand-art .v6-art-center{inset:58px 17px 76px}
+}
+.v6-statement .statement-wrap{width:min(1320px,calc(100% - 104px));margin-inline:auto}
+@media(max-width:900px){.v6-statement .statement-wrap{width:calc(100% - 48px)}}
+@media(max-width:650px){.v6-statement .statement-wrap{width:calc(100% - 34px)}}

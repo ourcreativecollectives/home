@@ -1,0 +1,70 @@
+/* Creative Collectives V15: measured refinements, not another redesign. */
+:root{--v15-yellow:#ffd32c;--v15-border:#46453d;--v15-text:#f4f0e6;--v15-muted:#d1cdc1}
+.hero-main{padding-top:clamp(42px,5vw,67px)}
+.hero h1{margin-top:22px;margin-bottom:14px;line-height:1.02;font-size:clamp(57px,7vw,104px)}
+.hero-desc{margin-top:17px;max-width:710px;line-height:1.57}
+.hero-cta{margin-top:23px}
+.hero-deck{margin-top:clamp(35px,4vw,55px)}
+.showcase{box-shadow:0 12px 42px #00000026}
+.showcase-visual img{object-position:center 47%}
+.feature-thumb.selected{box-shadow:0 0 0 1px #ffd32c44}
+.v15-proof-label{display:block;color:#b8b5a8;font-size:12px;line-height:1.55;max-width:400px}
+.deck-outro{flex-wrap:wrap}
+.service-demo .demo-bottom{flex-wrap:wrap;gap:14px}
+.v15-service-actions{display:flex;align-items:center;min-height:45px}
+.v15-service-evidence{font-size:13px;font-weight:750;border-bottom:1px solid #b8af8d;min-height:44px;display:inline-flex;align-items:center;color:#f2de98;gap:9px}
+.v15-service-evidence:hover{color:#fff4c5;border-color:#ffd32c}
+.v15-service-deliverables{flex-basis:100%;display:grid;grid-template-columns:118px 1fr;gap:11px;align-items:start;border-top:1px solid #46443d;padding-top:15px;color:#d6d1c1;font-size:13px;line-height:1.5}
+.v15-service-deliverables strong{color:#fff1b0}
+.v15-studio-terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px}
+.v15-studio-terms>div{border:1px solid #46443b;background:#1b1b19;border-radius:17px;padding:19px;display:flex;flex-direction:column;gap:9px}
+.v15-studio-terms b{font-size:15px;letter-spacing:-.02em;font-weight:700}
+.v15-studio-terms span{color:#c9c4b8;font-size:13px;line-height:1.55}
+.v15-pricing-footnote{font-size:14px;line-height:1.6;color:#c7c3b4;border-left:3px solid #edc82b;margin-top:23px;padding:7px 0 7px 18px}
+.v15-pricing-footnote b{color:#fff2bd}
+.price-card .v15-pricing-spec{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0 8px}
+.price-card .v15-pricing-spec span{font-size:11px;border:1px solid #5e5844;border-radius:9px;padding:6px 9px;color:#e7ddbe;line-height:1.4}
+.price-card .v15-scope-bullet{font-size:12px;color:#e1d4ab;line-height:1.5;margin:0 0 5px}
+.price-card .price-features{margin-top:14px}
+.price-card .price-scope{color:#d5d0c0}
+.v15-extra-fields{border:1px solid #575349;border-radius:15px;background:#1b1b18}
+.v15-extra-fields summary{list-style:none;cursor:pointer;position:relative;color:#eee9da;font-weight:700;padding:17px 47px 17px 18px;font-size:14px;display:flex;flex-direction:column;gap:5px;min-height:55px}
+.v15-extra-fields summary::-webkit-details-marker{display:none}
+.v15-extra-fields summary span:first-child{font-weight:400;font-size:12px;color:#b9b4a6}
+.v15-extra-fields .v15-expand-icon{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:23px;font-weight:400;color:#ffd32c}
+.v15-extra-fields[open] .v15-expand-icon{transform:translateY(-50%) rotate(45deg)}
+.v15-fields-body{border-top:1px solid #4a473e;padding:16px;display:flex;flex-direction:column;gap:16px}
+.v15-fields-body>label{font-size:14px;color:#e9e2d3;font-weight:650;display:flex;flex-direction:column;gap:8px}
+.v15-extra-fields .form-duo label{min-width:0}
+.v15-mail-fallback{border-radius:12px;background:#333027;border:1px solid #857249;color:#ffe4a3;padding:12px 15px;font-size:13px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;width:max-content;max-width:100%}
+.v15-mail-fallback[hidden]{display:none!important}
+.v15-contact-assurance{display:flex;flex-direction:column;margin-top:30px;gap:13px}
+.v15-contact-assurance span{font-size:13px;color:#d1ccbb;padding-left:17px;border-left:2px solid #ffcf2c}
+#submitInquiry[disabled]{opacity:.6;cursor:wait}
+.form-message{font-size:13px!important;color:#d5cdbc!important}
+#inquiryForm :is(input,textarea,select):user-invalid{border-color:#d88f72!important}
+#inquiryForm :is(input,textarea,select):focus-visible,.v15-extra-fields summary:focus-visible{outline:2px solid #ffd32c;outline-offset:3px}
+#inquiryForm textarea{min-height:130px}
+.v15-legal-status{max-width:900px;background:#fff3cc;border:1px solid #c29c46;border-radius:15px;padding:18px;color:#392d13;font-size:14px;line-height:1.7;margin-bottom:28px}
+/* more readable UI metadata */
+.deck-header .deck-heading,.deck-step,.demo-top,.price-disclosure,.v15-proof-label{letter-spacing:.025em}
+@media (max-width:900px){.v15-studio-terms{grid-template-columns:1fr 1fr}}
+@media (max-width:650px){
+  .hero-main{padding-top:39px}.hero h1{font-size:clamp(43px,10.6vw,60px);line-height:1.07}.hero-desc{font-size:15px;margin-top:15px}.hero-deck{margin-top:30px}
+  .showcase-visual{aspect-ratio:1.45}.showcase-info{min-height:210px}
+  .v15-studio-terms{grid-template-columns:1fr;gap:9px}.v15-studio-terms>div{padding:16px}
+  .v15-service-deliverables{grid-template-columns:1fr;gap:5px}
+  .v15-fields-body .form-duo{grid-template-columns:1fr}
+  .v15-proof-label{font-size:12px}
+  .v15-pricing-footnote{font-size:13px}
+  .hero-label{font-size:11px;letter-spacing:0;max-width:100%;white-space:normal;text-align:left}
+  .showcase-chip{font-size:11px;max-width:calc(100% - 28px)}
+  .showcase-info p{font-size:14px}
+  .demo-top{font-size:11px}
+  .cc-demo-label{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.hero-deck *{animation:none!important}.v15-service-evidence{transition:none}}
+/* Author styles must not override hidden attribute on the unconfigured booking CTA. */
+[hidden]{display:none!important}
+/* V16.5.9: the homepage no longer has a location label above the headline. */
+.v15-hero .hero-main > h1 { margin-top: 0; }

@@ -1,0 +1,90 @@
+/* Creative Collectives V16.5.10 — service usability and retained-dark-surface contrast.
+   Host styles only; the official Atmosphere v2.0.0 SDK is unchanged. */
+
+/* Non-selected services used to have cream hover panels with nearly white copy. */
+.service-button:not(.active):is(:hover,:focus-visible) {
+  background: #eeece4;
+  border-color: #beb89e;
+  color: #24221b;
+}
+.service-button:not(.active):is(:hover,:focus-visible) :is(span,b) {
+  color: #555043;
+}
+.service-button.active,
+.service-button.active :is(span,b) { color: #201c11; }
+
+/* Retain the whole client project artwork rather than cutting off packaging/typography.
+   The preview remains a contained cinematic frame, with metadata outside the image. */
+.service-demo .demo-canvas {
+  overflow: hidden;
+  background: #151512;
+  min-width: 0;
+  display: block;
+  flex: 0 0 310px;
+  height: 310px;
+  max-height: 310px;
+}
+.service-demo .cc-demo-photo {
+  width: 100%; height: 100%;
+  overflow: hidden;
+  display: block;
+}
+.service-demo .cc-demo-photo img {
+  display: block;
+  width: 100%; height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #151512;
+}
+.service-demo:hover .cc-demo-photo img { transform: none; }
+.service-demo .demo-top { display: flex; justify-content: space-between; gap: 12px; min-width: 0; }
+.service-demo .demo-top > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.service-demo #demoNumber { white-space: nowrap; }
+@media (max-width: 1210px) {
+  .service-demo .demo-canvas { flex-basis: 285px; height: 285px; max-height: 285px; }
+}
+@media (max-width: 650px) {
+  .service-demo .demo-canvas { flex-basis: 236px; height: 236px; max-height: 236px; }
+  .service-demo .demo-top { padding: 11px 12px; font-size: 10px; }
+  .service-demo .demo-top .dim { display: inline; }
+  .service-demo .cc-demo-label { font-size: 9px; }
+}
+
+/* Pricing and scope panels retain their dark art direction in both Atmosphere modes.
+   Use their own light foreground palette instead of global parchment text tokens. */
+#pricing .price-card,
+#pricing .price-card.recommended {
+  color: #f7f5ec;
+}
+#pricing .price-card :is(h3,.price-amount) {
+  color: #f7f5ec;
+}
+#pricing .price-card :is(.price-desc,.price-scope,.v15-scope-bullet) {
+  color: #d7d4c9;
+}
+#pricing .price-card .price-spot small { color: #d7d1bc; }
+#pricing .price-card .price-amount span { color: #cdc8b7; }
+#pricing .price-card .price-features,
+#pricing .price-card .price-features li { color: #e1ded4; }
+#pricing .price-card .v15-pricing-spec span { color: #f0e5c0; }
+#pricing .price-card .price-spot .rec { color: #1c1a12; }
+#pricing .price-card .pill-yellow { color: #171510; background: #ffc400; }
+
+:root[data-theme="light"] #pricing .scope-strip,
+:root[data-theme="dark"] #pricing .scope-strip { color: #f5f1e7; }
+:root[data-theme="light"] #pricing .scope-strip h3,
+:root[data-theme="dark"] #pricing .scope-strip h3 { color: #faf7eb; }
+:root[data-theme="light"] #pricing .scope-strip p,
+:root[data-theme="dark"] #pricing .scope-strip p { color: #d6d1c4; }
+:root[data-theme="light"] #pricing .scope-strip .eyebrow,
+:root[data-theme="dark"] #pricing .scope-strip .eyebrow { color: #fbd348; }
+:root[data-theme="light"] #pricing .scope-strip .text-action,
+:root[data-theme="dark"] #pricing .scope-strip .text-action { color: #ffe078; }
+:root[data-theme="light"] #pricing .scope-strip .text-action:hover,
+:root[data-theme="dark"] #pricing .scope-strip .text-action:hover { color: #fff5b6; }
+
+/* Preserved yellow action backgrounds must never inherit parchment text color. */
+:root[data-theme="light"] .service-button.active,
+:root[data-theme="dark"] .service-button.active { background: #ffd22c; color: #191813; }
+:root[data-theme="light"] .service-button.active :is(span,b),
+:root[data-theme="dark"] .service-button.active :is(span,b) { color: #242119; }

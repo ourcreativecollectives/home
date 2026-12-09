@@ -1,0 +1,16 @@
+/* Creative Collectives — owned social profile links, 2026 */
+.cc-social-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cc-social-links .cc-social-link{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:10px 14px;border:1px solid #555248;border-radius:999px;background:#22221f;color:#eee9dc!important;text-decoration:none!important;font-size:13px;line-height:1.25;font-weight:700;letter-spacing:.005em;transition:color .18s,border-color .18s,background .18s,transform .18s}
+.cc-social-links .cc-social-link:hover{background:#33301f;color:#ffd32c!important;border-color:#d8ae20;transform:translateY(-2px)}
+.cc-social-links .cc-social-link:focus-visible{outline:3px solid #ffd32c;outline-offset:3px}
+.cc-social-link .cc-social-arrow{font-size:15px;color:#ffd32c;line-height:1}
+.cc-social-links--contact{margin:24px 0 12px}
+.cc-social-links--footer{margin:8px 0 24px;padding:0}
+.cc-social-links--sub{margin:4px 0 16px}
+.footer .cc-social-links--footer{border-top:1px solid #3a3933;padding-top:21px;margin-top:8px}
+.footer .cc-social-links--footer .cc-social-link{background:transparent}
+.subfooter .cc-social-links--sub{grid-column:1 / -1;width:100%}
+.subfooter .cc-social-links--sub .cc-social-link{font-size:12px}
+.v14-work-page .cc-social-links--archive{padding:4px 0 20px}
+@media(max-width:600px){.cc-social-links{gap:8px}.cc-social-links .cc-social-link{padding:10px 12px;font-size:12px;min-height:44px}.footer .cc-social-links--footer{margin-bottom:16px}.cc-social-links--contact{margin-top:19px}}
+@media(prefers-reduced-motion:reduce){.cc-social-links .cc-social-link{transition:none}.cc-social-links .cc-social-link:hover{transform:none}}

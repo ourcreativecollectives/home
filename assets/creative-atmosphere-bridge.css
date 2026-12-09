@@ -1,0 +1,335 @@
+/* Creative Collectives / Atmosphere SDK v2.0.0 semantic host adapter.
+   The authoritative Control Center and theme engine are in the official pinned SDK files.
+   Keep original Creative dark design; use soft parchment for the optional light appearance. */
+:root {
+  --at-panel-z: 9000;
+  --at-accent2: #9b8960;
+  --cc-atmo-lift: 0px;
+}
+:root[data-theme="dark"] {
+  --at-bg: #10100f;
+  --at-surface: #1b1b19;
+  --at-surface-2: #252521;
+  --at-text: #f5f3e9;
+  --at-muted: #c0bdb0;
+  --at-border: #45443e;
+  --at-shadow: 0 16px 40px #0005;
+  --bg: var(--at-bg);
+  --bg2: #161614;
+  --surface: var(--at-surface);
+  --surface2: var(--at-surface-2);
+  --cream: var(--at-text);
+  --muted: var(--at-muted);
+  --line: var(--at-border);
+  --edge: #494940;
+  --yellow: #ffd22c;
+}
+:root[data-theme="light"] {
+  --at-bg: #f8f7f2;
+  --at-surface: #fffefa;
+  --at-surface-2: #efede4;
+  --at-text: #1d1c19;
+  --at-muted: #5f5d54;
+  --at-border: #d9d5c6;
+  --at-shadow: 0 16px 40px #3f3a2614;
+  --bg: var(--at-bg);
+  --bg2: #f2efe6;
+  --surface: var(--at-surface);
+  --surface2: var(--at-surface-2);
+  --cream: var(--at-text);
+  --muted: var(--at-muted);
+  --line: var(--at-border);
+  --edge: #c8c1ab;
+  --yellow: #e5b800;
+}
+html { background: var(--at-bg); }
+body, body.v6-detail-page { background: var(--at-bg); color: var(--at-text); }
+/* Preserve the brand's expressive yellow for icons and action buttons. */
+:root[data-theme="light"] .scribble,
+:root[data-theme="light"] .period { color: #967000; }
+/* Nav, hero, and key surfaces: semantic bindings without replacing product layout. */
+.site-header, .subheader, .v6-detail-page .subheader {
+  background: color-mix(in srgb, var(--at-bg) 94%, transparent) !important;
+  border-color: var(--at-border) !important;
+}
+.nav-links, .nav-search, .brand-icon, .mobile-menu, .mobile-nav {
+  background: var(--at-surface-2); border-color: var(--at-border);
+}
+.nav-links a, .nav-search, .keycap { color: var(--at-muted); }
+.nav-links a:hover, .nav-links a:focus-visible, .nav-search:hover { background: var(--at-surface); color:var(--at-text); }
+.mobile-menu span { background:var(--at-text); }
+.mobile-nav a { border-color:var(--at-border); }
+.hero, .v15-hero, .v6-detail-page .detail-hero, .v6-service-page .detail-hero,
+.v6-detail-page .body-split, .v6-detail-page .deliverables,
+.v6-case-gallery, .v6-service-worlds, .v15-case-evidence {
+  background: var(--at-bg); color: var(--at-text);
+}
+.hero-label, .showcase, .showcase-info, .why-card, .approach-card, .proof-item,
+.service-card, .price-card, .faq-item, .contact-card, .quote-panel,
+.v6-detail-page .deliver-grid>div, .v6-detail-page .notice, .v6-detail-page .longform aside,
+.service-scope-note, .v6-next-project, .v6-case-caption {
+  border-color: var(--at-border);
+}
+.showcase { background:var(--at-surface); }
+.hero-label, .showcase-info, .feature-thumb { background:var(--at-surface-2); }
+:root[data-theme="light"] .hero-noise { opacity:.08; }
+.hero-desc, .showcase-info p, .eyebrow, .showcase-info .eyebrow,
+.v6-detail-page .body-split p, .v6-detail-page .detail-copy .lede,
+.v6-detail-page .article-section p, .v6-detail-page .longform>.lede { color:var(--at-muted); }
+/* SDK surface markers on existing insight cards keep their original footprint. */
+.insight-card[data-at-surface] { padding:0; border-radius:15px; color:var(--at-text); }
+.insight-card[data-at-surface] :is(h3,p) { color:inherit; }
+:root[data-at-elevation=flat] :is(.showcase,.why-card,.proof-item,.service-scope-note,.insight-card) { box-shadow:none!important; }
+:root[data-at-elevation=raised] :is(.showcase,.why-card,.proof-item,.service-scope-note,.insight-card) { box-shadow:var(--at-shadow); }
+/* Fine-grained UI control on existing non-essential surfaces (glass and radius). */
+:where(.showcase,.why-card,.proof-item,.service-scope-note) {
+  backdrop-filter: blur(var(--at-blur));
+}
+:root[data-at-floating=true] :is(.why-card,.proof-item) { will-change:translate; }
+/* SDK motion intensity/speed and hover policy also govern existing product microinteractions. */
+:root[data-theme] :is(.pill,.circle-btn,.feature-thumb,.insight-card) {
+  transition-duration:var(--at-ui-normal);
+}
+:root[data-at-hover="true"] :is(.pill,.circle-btn):hover {
+  transform:translateY(calc(-2px * var(--at-motion)));
+}
+:root[data-at-hover="false"] :is(.pill,.circle-btn,.feature-thumb,.insight-card,.why-card,.proof-item):hover,
+:root[data-at-static="true"] :is(.pill,.circle-btn,.feature-thumb,.insight-card,.why-card,.proof-item):hover {
+  transform:none!important;
+}
+
+/* Light appearance deliberately avoids crude global inversion of images and identity marks. */
+:root[data-theme="light"] .site-header .brand-icon {
+  border-color:#ddd6be; background:#23221e;
+}
+:root[data-theme="light"] .site-header .brand-type,
+:root[data-theme="light"] .v6-detail-page .subbrand span { color:#24231d; }
+:root[data-theme="light"] .subbrand img,
+:root[data-theme="light"] .cc-footer-brand img { /* white logo remains legible on the dark brand icon plate */ filter:brightness(0) invert(1); }
+:root[data-theme="light"] .subheader .subbrand img { background:#25231f; border-radius:9px; padding:4px; }
+:root[data-theme="light"] .hero-label { color:#575349; border-color:var(--at-border); }
+:root[data-theme="light"] .showcase-info :is(h2,h3),
+:root[data-theme="light"] .v6-detail-page .detail-copy h1 { color:#242219; }
+:root[data-theme="light"] .feature-thumb, :root[data-theme="light"] .circle-btn {
+  background:#f1ede2; border-color:#d8d3c5; color:#38352e;
+}
+:root[data-theme="light"] .pill-outline { background:#fffefa; border-color:#d6ceb9; color:#26241e; }
+:root[data-theme="light"] .pill-yellow, :root[data-theme="light"] .btn-nav { background:#ffc400; color:#1c1913; }
+:root[data-theme="light"] .v6-detail-page .detail-hero,
+:root[data-theme="light"] .v6-detail-page .body-split,
+:root[data-theme="light"] .v6-detail-page .deliverables,
+:root[data-theme="light"] .v6-service-worlds,
+:root[data-theme="light"] .v6-case-gallery { color:var(--at-text); }
+:root[data-theme="light"] .v6-detail-page .pills span,
+:root[data-theme="light"] .v6-detail-page .deliver-grid>div,
+:root[data-theme="light"] .v6-detail-page .notice,
+:root[data-theme="light"] .v6-detail-page .longform aside,
+:root[data-theme="light"] .service-scope-note,
+:root[data-theme="light"] .v6-case-caption,
+:root[data-theme="light"] .v6-next-project {
+  background:var(--at-surface); color:var(--at-text); border-color:var(--at-border);
+}
+:root[data-theme="light"] .v6-detail-page .longform,
+:root[data-theme="light"] .v6-detail-page .notice p,
+:root[data-theme="light"] .v6-detail-page .longform aside,
+:root[data-theme="light"] .v6-detail-page .deliver-grid>div { color:var(--at-text); }
+:root[data-theme="light"] .v6-detail-page .back,
+:root[data-theme="light"] .v6-detail-page .section-num,
+:root[data-theme="light"] .v6-detail-page .detail-copy .eyebrow { color:#946d00; }
+:root[data-theme="light"] .v6-detail-page .detail-next { background:#ffc400; color:#191813; }
+:root[data-theme="light"] .detail-photo, :root[data-theme="light"] .service-photo { box-shadow:0 15px 35px #322e221f; }
+/* Secondary editorial surfaces retain contrast in both modes. */
+:root[data-theme="light"] .archive-hero,
+:root[data-theme="light"] .page-intro,
+:root[data-theme="light"] .work-section,
+:root[data-theme="light"] .article-list,
+:root[data-theme="light"] .section-pad,
+:root[data-theme="light"] .insights-teaser,
+:root[data-theme="light"] .faq-section,
+:root[data-theme="light"] .approach-section,
+:root[data-theme="light"] .service-section { background:var(--at-bg); color:var(--at-text); }
+:root[data-theme="light"] .cc-footer { background:#292720; color:#f3eee1; }
+:root[data-theme="light"] .cc-footer a { color:inherit; }
+/* Respect the SDK's real background gallery: remove opaque host cover only for alternates. */
+:root[data-cc-at-ambient="on"] body { background:transparent; }
+:root[data-cc-at-ambient="on"] :is(.hero,.v15-hero,.archive-hero,.page-intro,.insights-teaser,.section-pad,.work-section,.faq-section,.approach-section,.service-section,
+.v6-detail-page .detail-hero,.v6-service-page .detail-hero,.v6-detail-page .body-split,.v6-detail-page .deliverables,.v6-service-worlds,.v6-case-gallery) {
+  background:transparent !important;
+}
+
+/* Reading scale and density now affect native website content, not only SDK controls. */
+:root[data-theme] .hero-desc { font-size:calc(17px * var(--at-font-scale)); }
+:root[data-theme] :is(.detail-copy p,.body-split p,.longform p,.article-section p,
+.why-card p,.insight-card p,.service-scope-note p,.faq-answer p,.approach-section p) {
+  font-size:calc(15px * var(--at-font-scale));
+}
+:root[data-theme] :is(.insight-grid,.deliver-grid) { gap:calc(var(--at-space) * 1.375); }
+:root[data-theme] .feature-rail { gap:calc(var(--at-space) * .625); }
+/* The SDK contrast mode must outrank the Creative site palette overrides. */
+:root[data-theme="light"][data-at-contrast="true"] {
+  --at-bg:#fff;--at-surface:#fff;--at-surface-2:#eee;
+  --at-text:#080808;--at-muted:#242424;--at-border:#606060;
+  --bg:var(--at-bg);--bg2:var(--at-surface-2);--surface:var(--at-surface);
+  --cream:var(--at-text);--muted:var(--at-muted);--line:var(--at-border);
+}
+:root[data-theme="dark"][data-at-contrast="true"] {
+  --at-bg:#000;--at-surface:#000;--at-surface-2:#181818;
+  --at-text:#fff;--at-muted:#f0f0f0;--at-border:#a5a5a5;
+  --bg:var(--at-bg);--bg2:var(--at-surface-2);--surface:var(--at-surface);
+  --cream:var(--at-text);--muted:var(--at-muted);--line:var(--at-border);
+}
+
+/* Original site star effects are product-owned, so hide/pause only when Atmosphere asks. */
+:root[data-cc-at-decorative="off"] .cc-starfield,
+:root[data-cc-at-decorative="off"] .v15-hero::before,
+:root[data-cc-at-decorative="off"] .v15-hero::after { opacity:0!important; animation:none!important; }
+:root[data-at-static="true"] .cc-starfield::before,
+:root[data-at-static="true"] .cc-starfield::after,
+:root[data-at-static="true"] .v15-hero::before { animation:none!important; will-change:auto; }
+:root[data-at-focus="true"] .at-background { opacity:0!important; }
+/* When motion is off, disable optional host decoration without disabling live work controls. */
+:root[data-at-static="true"] :is(.brand-ping,.hero-noise,.tiny-spark) { animation:none!important; }
+:root[data-at-scroll="native"] { scroll-behavior:auto!important; }
+:root[data-at-static="true"] { scroll-behavior:auto!important; }
+/* Official Atmosphere UI remains untouched. Only clearance is adjusted for site consent. */
+.at-shell { bottom:calc(max(18px, env(safe-area-inset-bottom)) + var(--cc-atmo-lift,0px)); }
+.at-panel { max-height:calc(100dvh - 100px - env(safe-area-inset-bottom) - var(--cc-atmo-lift,0px)); }
+@media (max-width:480px) {
+  .at-shell { left:max(12px,env(safe-area-inset-left)); bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--cc-atmo-lift,0px)); }
+  .at-panel { max-height:calc(100dvh - 90px - env(safe-area-inset-bottom) - var(--cc-atmo-lift,0px)); }
+}
+@media(prefers-reduced-motion:reduce){
+  .cc-starfield::before,.cc-starfield::after,.v15-hero::before { animation:none!important; }
+  :root { scroll-behavior:auto!important; }
+}
+
+/* V16.5.8 — Accessible contrast in Atmosphere Light appearance.
+   Keep the existing Creative visual identity and official Atmosphere engine intact.
+   Dark card surfaces remain dark, with explicitly light foreground text;
+   parchment surfaces use ink and a darker brand-gold text treatment. */
+:root[data-theme="light"] {
+  --cc-light-ink: #26241e;
+  --cc-light-secondary: #555248;
+  --cc-light-gold: #896600;
+  --cc-dark-card-ink: #f7f5eb;
+  --yellow: var(--cc-light-gold); /* text/line accents; action fills remain official #FFC400 */
+}
+/* Never inherit the global ink color into the retained charcoal cards. */
+:root[data-theme="light"] :is(.why-card,.step,.v15-studio-terms > div) {
+  color: var(--cc-dark-card-ink);
+}
+:root[data-theme="light"] :is(.why-card h3,.step h3,.v15-studio-terms > div > b) {
+  color: var(--cc-dark-card-ink);
+}
+:root[data-theme="light"] :is(.why-card p,.step p,.v15-studio-terms > div > span) {
+  color: #d3d0c6;
+}
+/* Editorial descriptions, legal notes and project-selector labels on parchment. */
+:root[data-theme="light"] :is(
+  .title-pair > p, .deck-outro > p, .v15-proof-label,
+  .insights-teaser > div > p, .price-disclosure,
+  .v15-pricing-footnote, .v15-pricing-footnote b,
+  .scope-strip h3, .scope-strip p, .deck-heading,
+  .deck-heading .muted-label, .deck-step,
+  .faqs details > p, .faq-section .title-pair > p,
+  .service-section .title-pair > p, .approach-section .title-pair > p
+) { color: var(--cc-light-secondary); }
+:root[data-theme="light"] :is(.scope-strip h3,.v15-pricing-footnote b) {
+  color: var(--cc-light-ink);
+}
+:root[data-theme="light"] .feature-thumb span { color: var(--cc-light-ink); }
+:root[data-theme="light"] .feature-thumb[aria-pressed="true"] span { font-weight: 700; }
+:root[data-theme="light"] .insights-teaser h2 em,
+:root[data-theme="light"] :is(.title-pair h2 em,.faq-section .title-pair em) {
+  color: var(--cc-light-gold);
+}
+:root[data-theme="light"] .scope-strip .text-action { color: var(--cc-light-gold); }
+/* Contact keeps its original dark block, regardless of page appearance. */
+:root[data-theme="light"] .contact-section,
+:root[data-theme="light"] .contact-section h2,
+:root[data-theme="light"] .contact-section .direct-email {
+  color: var(--cc-dark-card-ink);
+}
+:root[data-theme="light"] .contact-section h2 em { color: #ffd02f; }
+/* Brand yellow is still available as the visual action/focus accent. */
+:root[data-theme="light"] :is(.pill-yellow,.btn-nav) { background: #ffc400; color: #1c1913; }
+/* Footer's small ecosystem attribution should remain readable. */
+:root[data-theme="light"] .cc-footer .cc-footer-base,
+:root[data-theme="light"] .cc-footer .cc-footer-base span { color: #d5d0c3; }
+/* The service showcase and contact area intentionally stay charcoal in light mode. */
+:root[data-theme="light"] .service-demo h3,
+:root[data-theme="light"] .service-demo .service-copy h3 {
+  color: var(--cc-dark-card-ink);
+}
+:root[data-theme="light"] .service-demo .eyebrow.yellow,
+:root[data-theme="light"] .contact-section .eyebrow.yellow { color: #ffd02f; }
+:root[data-theme="light"] .why-bottom > span { color: var(--cc-light-secondary); }
+:root[data-theme="light"] .why-bottom > a { color: var(--cc-light-gold); }
+:root[data-theme="light"] .skip-link { background: #ffc400; color: #191813; }
+:root[data-theme="light"] .scribble { color: #816000; }
+/* V16.5.8 — Shared inner-page light surfaces and editorial contrast. */
+:root[data-theme="light"] body.v6-detail-page .detail-hero,
+:root[data-theme="light"] body.v6-service-page .detail-hero {
+  background: var(--at-bg) !important;
+  color: var(--cc-light-ink);
+}
+:root[data-theme="light"] body.v6-detail-page :is(
+  .detail-copy h1,.detail-copy .lede,.v6-case-index,
+  .v6-case-index span,.section-num,.detail-copy .eyebrow,.back
+) { color: var(--cc-light-ink); }
+:root[data-theme="light"] body.v6-detail-page :is(.section-num,.detail-copy .eyebrow,.back) {
+  color: #735800;
+}
+:root[data-theme="light"] body.v6-detail-page :is(
+  .v6-service-worlds-header p,.v6-gallery-header p,
+  .v6-service-worlds-grid p,.v6-case-gallery p,
+  .v15-evidence-intro > p,.v15-project-external,
+  .service-scope-note p,.service-scope-note a:not(.cta),
+  .detail-proof > p
+) { color: var(--cc-light-secondary); }
+:root[data-theme="light"] body.v6-detail-page .service-scope-note h3,
+:root[data-theme="light"] body.v6-detail-page .v15-evidence-intro h2 { color: var(--cc-light-ink); }
+:root[data-theme="light"] body.v6-detail-page .service-scope-note a { color: var(--cc-light-gold); }
+:root[data-theme="light"] body.v6-detail-page .cta { color: #191813; background: #ffc400; }
+:root[data-theme="light"] body.v6-detail-page :is(
+  .v6-next-project small,.v6-next-project a,
+  .v6-service-worlds-header > span,.v6-gallery-header > span,
+  .v15-case-evidence a:not(.cta)
+) { color: var(--cc-light-gold); }
+:root[data-theme="light"] body.v6-detail-page :is(
+  .v6-case-index,.v6-case-index span,
+  .v6-service-worlds-header,.v6-gallery-header,
+  .v6-gallery-header p
+) { color: var(--cc-light-secondary); }
+/* The full-bleed evidence panels keep their own contrast pairing. */
+:root[data-theme="light"] body.v6-detail-page .v15-evidence-intro :is(h2,h3) {
+  color: var(--cc-light-ink);
+}
+:root[data-theme="light"] :is(.page-intro,.archive-hero) .eyebrow,
+:root[data-theme="light"] .longform > .eyebrow { color: var(--cc-light-gold); }
+:root[data-theme="light"] :is(.page-intro,.archive-hero) > p { color: var(--cc-light-secondary); }
+:root[data-theme="light"] .article-card small { color: #806000; }
+:root[data-theme="light"] .v6-detail-page .longform .back { color: #735800; }
+/* Match detail-copy to its light-mode hero; v5 had an opaque dark inset. */
+:root[data-theme="light"] body.v6-detail-page .detail-hero .detail-copy {
+  background: var(--at-bg) !important;
+}
+:root[data-theme="light"] body.v6-detail-page .v6-next-project p {
+  color: var(--cc-light-secondary);
+}
+/* Retain project archive's deliberate charcoal cards, but restore the heading ink. */
+:root[data-theme="light"] .v14-work-page .project-card h3 {
+  color: var(--cc-dark-card-ink);
+}
+:root[data-theme="light"] .archive-hero h1 em { color: var(--cc-light-gold); }
+/* Local white type over a real case-study image keeps its intended treatment. */
+:root[data-theme="light"] body.v6-detail-page .v6-photo-mark {
+  text-shadow: 0 2px 12px rgba(0,0,0,.40);
+}
+:root[data-theme="light"] body.v6-service-page .body-split p {
+  color: var(--cc-light-secondary);
+}
+:root[data-theme="dark"] .cc-footer .cc-footer-credit span { color: #b9b4a8; }
+:root[data-theme="light"] body.v6-service-page .detail-hero .detail-copy > p:not(.lede) {
+  color: var(--cc-light-secondary);
+}

@@ -1,0 +1,21 @@
+/* Consistent inner-page navigation and project evidence */
+.subheader{position:sticky;top:0;z-index:90;backdrop-filter:blur(14px);background:#131311f3;border-bottom:1px solid #46443b}
+.subbrand{font-size:15px;gap:11px}
+.subheader nav a{min-height:44px;display:inline-flex;align-items:center;padding:9px 4px}
+.subheader nav a:hover{color:#ffdc57}
+.v15-inner-toggle{display:none;background:#24231d;color:#fff1d1;border:1px solid #696149;border-radius:99px;min-height:44px;padding:10px 18px;font:700 14px system-ui,sans-serif}
+.v15-inner-toggle span{margin-left:10px}
+.v15-case-evidence{background:#141411;color:#eee9dd;padding:clamp(45px,6vw,96px) clamp(20px,7vw,115px)}
+.v15-evidence-intro{max-width:950px}.v15-evidence-intro h2{font-size:clamp(34px,4vw,58px);margin:17px 0 20px;color:#f4f0e2}
+.v15-evidence-intro p{max-width:640px;color:#c4beb2;font-size:16px;line-height:1.65}
+.v15-evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:35px}
+.v15-evidence-grid article{border:1px solid #4c473b;border-radius:20px;background:#24231e;padding:26px;min-height:235px}
+.v15-evidence-grid small{font-size:11px;color:#f7d353;letter-spacing:.05em}
+.v15-evidence-grid h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.045em;color:#f5f1e3;margin:25px 0 13px}
+.v15-evidence-grid p{font-size:14px;line-height:1.65;color:#cdc8bc;margin:0}
+.v15-project-external{font-size:14px;color:#d8d3c2;margin-top:24px;line-height:1.65}.v15-project-external a{color:#ffdd62;text-decoration:underline}
+.v15-legal-status{max-width:880px;background:#fff3cb;color:#3a2b0e;padding:22px;border:1px solid #cba747;border-radius:15px;margin:0 0 28px;font-size:15px;line-height:1.7}
+@media(max-width:850px){.v15-evidence-grid{grid-template-columns:1fr}.v15-evidence-grid article{min-height:auto}.subheader{flex-wrap:wrap;padding:14px 20px}.subheader nav{display:none;width:100%;order:3;flex-direction:column;align-items:stretch;gap:0;padding:8px 0;border-top:1px solid #454137}.subheader nav[data-open="true"]{display:flex}.subheader nav a{min-height:48px;font-size:15px}.subheader .sub-nav-cta{display:flex;align-self:start;margin-top:9px}.v15-inner-toggle{display:inline-flex;align-items:center;margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.subheader *{transition:none!important}}
+/* Guard against oversized inline editorial artwork in insights pages. */
+.longform img,.article-hero-visual,.article-section img{max-width:100%;height:auto}
