@@ -58,7 +58,23 @@ body > main, body > footer, body > .subfooter {
     radial-gradient(circle 1.65px at 36% 6%, #f9f6e8 94%, transparent),
     radial-gradient(circle 1.4px at 57% 16%, #fff8e5 94%, transparent),
     radial-gradient(circle 1.8px at 76% 83%, #fce4a3 92%, transparent),
-    radial-gradient(circle 1.45px at 88% 52%, #f7f4e5 94%, transparent);
+    radial-gradient(circle 1.45px at 88% 52%, #f7f4e5 94%, transparent),
+    radial-gradient(circle 0.96px at 61% 12%, rgba(255,218,188,.78) 93%, transparent),
+    radial-gradient(circle 1.34px at 82% 25%, rgba(255,243,170,.78) 93%, transparent),
+    radial-gradient(circle 1.09px at 24% 37%, rgba(255,236,225,.78) 93%, transparent),
+    radial-gradient(circle 0.94px at 86% 45%, rgba(255,237,155,.78) 93%, transparent),
+    radial-gradient(circle 1.04px at 85% 34%, rgba(255,245,211,.78) 93%, transparent),
+    radial-gradient(circle 1.03px at 95% 45%, rgba(255,240,175,.78) 93%, transparent),
+    radial-gradient(circle 1.12px at 50% 22%, rgba(255,247,194,.78) 93%, transparent),
+    radial-gradient(circle 1.40px at 42% 80%, rgba(255,225,171,.78) 93%, transparent),
+    radial-gradient(circle 1.37px at 9% 43%, rgba(255,248,180,.78) 93%, transparent),
+    radial-gradient(circle 1.19px at 37% 55%, rgba(255,242,219,.78) 93%, transparent),
+    radial-gradient(circle 0.95px at 24% 36%, rgba(255,222,157,.78) 93%, transparent),
+    radial-gradient(circle 1.34px at 80% 73%, rgba(255,250,200,.78) 93%, transparent),
+    radial-gradient(circle 0.94px at 31% 29%, rgba(255,220,161,.78) 93%, transparent),
+    radial-gradient(circle 1.07px at 82% 66%, rgba(255,223,215,.78) 93%, transparent),
+    radial-gradient(circle 0.92px at 82% 17%, rgba(255,226,190,.78) 93%, transparent),
+    radial-gradient(circle 1.15px at 18% 5%, rgba(255,218,189,.78) 93%, transparent);
   opacity: .84;
   animation: cc-star-glide 48s ease-in-out infinite alternate;
 }
@@ -79,7 +95,21 @@ body > main, body > footer, body > .subfooter {
     radial-gradient(circle 1.2px at 3% 39%, #fffbea 94%, transparent),
     radial-gradient(circle 1.35px at 37% 73%, #fff8d8 94%, transparent),
     radial-gradient(circle 1.55px at 68% 25%, #ffe1a2 94%, transparent),
-    radial-gradient(circle 1.4px at 84% 7%, #fff8d8 94%, transparent);
+    radial-gradient(circle 1.4px at 84% 7%, #fff8d8 94%, transparent),
+    radial-gradient(circle 1.25px at 67% 38%, rgba(255,250,196,.78) 93%, transparent),
+    radial-gradient(circle 1.35px at 61% 28%, rgba(255,242,206,.78) 93%, transparent),
+    radial-gradient(circle 1.00px at 63% 36%, rgba(255,233,224,.78) 93%, transparent),
+    radial-gradient(circle 0.91px at 91% 35%, rgba(255,253,166,.78) 93%, transparent),
+    radial-gradient(circle 1.02px at 97% 86%, rgba(255,232,159,.78) 93%, transparent),
+    radial-gradient(circle 1.33px at 41% 65%, rgba(255,245,164,.78) 93%, transparent),
+    radial-gradient(circle 1.27px at 58% 96%, rgba(255,226,179,.78) 93%, transparent),
+    radial-gradient(circle 1.29px at 56% 36%, rgba(255,240,177,.78) 93%, transparent),
+    radial-gradient(circle 1.41px at 69% 54%, rgba(255,251,150,.78) 93%, transparent),
+    radial-gradient(circle 1.31px at 61% 19%, rgba(255,236,168,.78) 93%, transparent),
+    radial-gradient(circle 0.98px at 77% 40%, rgba(255,231,179,.78) 93%, transparent),
+    radial-gradient(circle 1.10px at 76% 26%, rgba(255,242,179,.78) 93%, transparent),
+    radial-gradient(circle 1.28px at 36% 26%, rgba(255,224,160,.78) 93%, transparent),
+    radial-gradient(circle 1.02px at 54% 13%, rgba(255,218,206,.78) 93%, transparent);
   opacity: .52;
   animation: cc-star-breathe 11s ease-in-out infinite alternate,
              cc-star-glide-reverse 63s ease-in-out infinite alternate;
@@ -126,7 +156,25 @@ body > main, body > footer, body > .subfooter {
     radial-gradient(circle 1.7px at 96% 70%, rgba(255,241,194,.81) 94%, transparent),
     radial-gradient(circle 1.55px at 10% 91%, rgba(255,251,234,.82) 94%, transparent),
     radial-gradient(circle 1.45px at 38% 94%, rgba(255,234,168,.8) 94%, transparent),
-    radial-gradient(circle 1.7px at 92% 91%, rgba(255,255,239,.82) 94%, transparent);
+    radial-gradient(circle 1.7px at 92% 91%, rgba(255,255,239,.82) 94%, transparent),
+    radial-gradient(circle 0.92px at 97% 19%, rgba(255,218,198,.78) 93%, transparent),
+    radial-gradient(circle 1.27px at 29% 41%, rgba(255,254,181,.78) 93%, transparent),
+    radial-gradient(circle 1.19px at 17% 85%, rgba(255,223,216,.78) 93%, transparent),
+    radial-gradient(circle 1.43px at 34% 10%, rgba(255,230,196,.78) 93%, transparent),
+    radial-gradient(circle 1.19px at 42% 85%, rgba(255,230,165,.78) 93%, transparent),
+    radial-gradient(circle 0.95px at 23% 85%, rgba(255,239,200,.78) 93%, transparent),
+    radial-gradient(circle 1.11px at 19% 91%, rgba(255,221,170,.78) 93%, transparent),
+    radial-gradient(circle 0.91px at 58% 93%, rgba(255,250,189,.78) 93%, transparent),
+    radial-gradient(circle 1.01px at 38% 14%, rgba(255,231,206,.78) 93%, transparent),
+    radial-gradient(circle 1.01px at 32% 11%, rgba(255,239,171,.78) 93%, transparent),
+    radial-gradient(circle 0.96px at 62% 74%, rgba(255,227,213,.78) 93%, transparent),
+    radial-gradient(circle 0.97px at 11% 51%, rgba(255,233,211,.78) 93%, transparent),
+    radial-gradient(circle 1.25px at 9% 60%, rgba(255,227,168,.78) 93%, transparent),
+    radial-gradient(circle 1.15px at 26% 84%, rgba(255,223,174,.78) 93%, transparent),
+    radial-gradient(circle 1.29px at 74% 85%, rgba(255,236,213,.78) 93%, transparent),
+    radial-gradient(circle 1.43px at 30% 28%, rgba(255,254,206,.78) 93%, transparent),
+    radial-gradient(circle 1.34px at 23% 51%, rgba(255,254,184,.78) 93%, transparent),
+    radial-gradient(circle 1.15px at 8% 91%, rgba(255,230,196,.78) 93%, transparent);
   background-repeat: no-repeat;
   opacity: .94;
   animation: cc-hero-stars 29s ease-in-out infinite alternate;

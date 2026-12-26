@@ -1,0 +1,5 @@
+(()=>{'use strict';const current=document.currentScript;const img=new URL('nexus-fivecolor-mark.png',current.src).href;let overlay=null;let navigating=false;
+function clear(){if(overlay)overlay.remove();overlay=null;navigating=false}window.addEventListener('pageshow',clear);
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-nexus-entry]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||navigating)return;const url=new URL(a.href,location.href);if(url.origin!=='https://ourcollectives.github.io'||!url.pathname.startsWith('/Nexus/app/'))return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.dataset.atStatic==='true')return;e.preventDefault();navigating=true;overlay=document.createElement('div');overlay.className='cc-nexus-transition';overlay.setAttribute('role','status');overlay.innerHTML='<div class="cc-nexus-transition-inner"><img alt="" src="'+img+'"><p>Opening Nexus…</p></div>';document.body.append(overlay);requestAnimationFrame(()=>overlay?.classList.add('cc-show'));setTimeout(()=>location.assign(url.href),520);setTimeout(clear,6000);
+});})();

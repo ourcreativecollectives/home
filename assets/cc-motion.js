@@ -41,7 +41,7 @@
     }
     const scrollTop=window.scrollY;
     unique.forEach((el,i)=>{
-      el.setAttribute('data-cc-reveal', el.matches('.section-intro,.title-pair,.hero h1,.insights-teaser h2') ? 'headline' : el.matches('.why-card,.approach-step,.pricing-card,.price-card,.insight-card,.feature-rail,.faq-section details') ? 'card' : el.matches('section,article,.showcase,.feature-rail,.service-demo,.contact-form,form') ? 'subtle' : 'default');
+      el.setAttribute('data-cc-reveal', el.matches('.section-intro,.title-pair,.hero h1,.insights-teaser h2') ? 'headline' : el.matches('.why-card,.approach-step,.pricing-card,.price-card,.insight-card,.feature-rail,.faq-section details,.work-card,.project-card,.v15-case-evidence > *') ? 'card' : el.matches('section,article,.showcase,.feature-rail,.service-demo,.contact-form,form') ? 'subtle' : 'default');
       el.style.setProperty('--cc-delay',((i%3)*70)+'ms');
       const bounds=el.getBoundingClientRect();
       if(bounds.top<visible()*.89 && bounds.bottom>0 || bounds.top<0 && bounds.bottom>0){
