@@ -31,3 +31,23 @@ html.cc-motion-ready [data-cc-reveal="card"]:not(.cc-in-view){filter:blur(5px);t
 /* Focused recommendation: center the one-card result without changing comparison or small screens. */
 .cc-fit-single{justify-content:center}
 .cc-fit-single + .cc-fit-compare{display:block;margin-inline:auto}
+
+/* Three-answer rail: completed steps fill with the Creative Collectives accent. */
+#serviceFit{scroll-margin-top:108px}
+.cc-fit-progress{margin:0 0 26px;padding:0 0 20px;border-bottom:1px solid var(--at-border,#353530)}
+.cc-fit-progress-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;color:var(--at-muted,#b4b4a9);font-size:11px;font-weight:700;letter-spacing:.06em}
+#fitProgressCount{color:var(--at-text,#f5f3e9);font-variant-numeric:tabular-nums;letter-spacing:0}
+.cc-fit-progress-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.cc-fit-progress-steps>div{min-width:0;display:grid;gap:8px;color:var(--at-muted,#b4b4a9);font-size:12px;font-weight:650}
+.cc-fit-progress-steps i{display:block;height:6px;border-radius:999px;overflow:hidden;background:var(--at-border,#353530);position:relative}
+.cc-fit-progress-steps i:after{content:"";position:absolute;inset:0;background:#ffc400;transform:scaleX(0);transform-origin:left;transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.cc-fit-progress-steps [data-state="done"] i:after{transform:scaleX(1)}
+.cc-fit-progress-steps [data-state="current"] i{box-shadow:inset 0 0 0 1px #ffc400}
+.cc-fit-progress-steps [data-state="current"],.cc-fit-progress-steps [data-state="done"]{color:var(--at-text,#f5f3e9)}
+.cc-fit-option[aria-pressed="true"]{border-color:#ffc400}
+.cc-fit-option{animation:cc-fit-question-enter .32s cubic-bezier(.22,1,.36,1) both}
+@keyframes cc-fit-question-enter{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.cc-fit-progress{margin-bottom:20px;padding-bottom:16px}.cc-fit-progress-steps{gap:7px}.cc-fit-progress-steps>div{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.cc-fit-progress-steps i:after{transition:none!important}.cc-fit-option{animation:none!important}}
+:root[data-at-static="true"] .cc-fit-progress-steps i:after,:root[data-cc-at-decorative="off"] .cc-fit-progress-steps i:after,:root[data-at-reveal="false"] .cc-fit-progress-steps i:after{transition:none!important}
+:root[data-at-static="true"] .cc-fit-option,:root[data-cc-at-decorative="off"] .cc-fit-option,:root[data-at-reveal="false"] .cc-fit-option{animation:none!important}
